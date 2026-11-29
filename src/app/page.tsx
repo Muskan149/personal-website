@@ -10,18 +10,18 @@ export default function Home() {
           <span className="font-sans">mus</span>kan <span className="font-sans">mah</span>ajan
         </h1>
         <nav aria-label="Main" className="flex gap-5 text-base text-brown">
-          <a
-            href="/assets/resume/Mahajan_Muskan_Resume_Full_Stack_Website.pdf"
-            className="underline decoration-brown underline-offset-4"
-          >
-            resume
-          </a>
           <Link
             href="/experiences"
             className="underline decoration-brown underline-offset-4"
           >
             experiences
           </Link>
+          <a
+            href="/assets/resume/Mahajan_Muskan_Resume_Full_Stack_Website.pdf"
+            className="underline decoration-brown underline-offset-4"
+          >
+            resume
+          </a>
           <Link
             href="/marginalia"
             className="underline decoration-brown underline-offset-4"
