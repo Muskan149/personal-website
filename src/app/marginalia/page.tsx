@@ -6,8 +6,8 @@ import diwali from "@/assets/marginalia/diwali.jpeg";
 import nyc from "@/assets/marginalia/nyc.jpg";
 import nyc2 from "@/assets/marginalia/nyc2.png";
 import montserrat from "@/assets/marginalia/montserrat.jpeg";
-import religion from "@/assets/marginalia/religion.png";
 import turkey from "@/assets/marginalia/turkey.jpeg";
+import sf from "@/assets/marginalia/sf.jpeg";
 
 export const metadata = {
   title: "Marginalia — Muskan Mahajan",
@@ -35,11 +35,11 @@ export default function MarginaliaPage() {
             className="group relative block min-w-0"
           >
             <Image
-              src={turkey}
-              alt="Sipping tea in a spice and tea shop in Turkey"
+              src={sf}
+              alt="Posing in front of the Painted Ladies in San Francisco at sunset"
               fill
               sizes="(min-width: 768px) 320px, 50vw"
-              className="object-cover"
+              className="object-cover object-bottom"
             />
             <div className="pointer-events-none absolute inset-0 bg-brick/25 opacity-0 transition-opacity duration-200 group-hover:opacity-100" />
           </a>
@@ -66,8 +66,8 @@ export default function MarginaliaPage() {
           <div className="col-start-1 row-start-2 flex min-w-0 flex-col items-start gap-2 self-start">
             <div className="group relative w-full">
               <Image
-                src={religion}
-                alt="A note titled religion listing: fitness, job, SAHEY, W@CC, saying yes to life"
+                src={turkey}
+                alt="Sipping tea in a spice and tea shop in Turkey"
                 sizes="(min-width: 768px) 320px, 50vw"
                 className="block h-auto w-full"
               />
