@@ -48,6 +48,9 @@ const MAX_FLICK = 2400;
 const WHEEL_PX_PER_STOP = 40;
 
 const mod = (n: number, m: number) => ((n % m) + m) % m;
+// Node and browsers can disagree on the last digits of Math.sin/cos, which
+// causes hydration mismatches, so round computed values before rendering them.
+const round = (n: number) => Math.round(n * 1000) / 1000;
 const nearestStop = (angle: number) => Math.round(angle / STEP);
 
 type Engine = ReturnType<typeof createEngine>;
@@ -333,22 +336,22 @@ export default function ModeDial({ onChange, label = "Mode dial" }: ModeDialProp
     ridges.push(
       <g key={i}>
         <rect
-          x={x - w / 2}
+          x={round(x - w / 2)}
           y={55.4}
-          width={w}
+          width={round(w)}
           height={10.8}
-          rx={w / 2}
+          rx={round(w / 2)}
           fill="#a87a4a"
-          opacity={depth}
+          opacity={round(depth)}
         />
         <rect
-          x={x + w / 2}
+          x={round(x + w / 2)}
           y={56}
-          width={0.7 * facing}
+          width={round(0.7 * facing)}
           height={9.6}
           rx={0.35}
           fill="#fff4da"
-          opacity={0.5 * facing}
+          opacity={round(0.5 * facing)}
         />
       </g>,
     );
