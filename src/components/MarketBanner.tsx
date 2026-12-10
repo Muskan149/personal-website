@@ -3,7 +3,15 @@
 import Image from "next/image";
 import { useState } from "react";
 
-const WELCOME = "Welcome to my farmer’s market! Hover on a stall to learn more";
+// Touch screens can't hover, so they're told to tap instead.
+const WELCOME = (
+  <>
+    Welcome to my farmer’s market!{" "}
+    <span className="pointer-coarse:hidden">Hover on</span>
+    <span className="hidden pointer-coarse:inline">Tap</span> a stall to learn
+    more
+  </>
+);
 
 // Each stall is a separate PNG, all 724px tall. `flex` is set to the stall's
 // original pixel width, so every stall scales by the same factor and the row
@@ -55,6 +63,9 @@ export default function MarketBanner() {
 
   // Every caption (plus the welcome line) is rendered in one grid cell and only
   // the active one is opaque. Every caption crossfades over 100ms.
+  // On desktop the hidden captions still reserve space so hovering never shifts
+  // the page; on phones they're removed so the longest caption doesn't leave a
+  // big empty gap under the market.
   const captions = [
     { key: "welcome", text: WELCOME, active: activeIndex === null },
     ...stalls.map((stall, index) => ({
@@ -95,7 +106,7 @@ export default function MarketBanner() {
             key={caption.key}
             aria-hidden={!caption.active}
             className={`col-start-1 row-start-1 px-4 py-2 transition-opacity duration-100 motion-reduce:transition-none ${
-              caption.active ? "opacity-100" : "opacity-0"
+              caption.active ? "opacity-100" : "opacity-0 max-md:hidden"
             }`}
           >
             {caption.text}
