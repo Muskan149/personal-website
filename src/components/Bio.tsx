@@ -12,7 +12,7 @@ export default function Bio({
   onTogglePin,
 }: BioProps) {
   return (
-    <div className="space-y-6 font-serif text-base leading-7 text-brown-deep">
+    <div className="space-y-6 font-serif text-[15px] leading-6.5 text-brown-deep md:text-base md:leading-7">
       {bio.map((segments, i) => (
         <p key={i}>
           {segments.map((segment) => {

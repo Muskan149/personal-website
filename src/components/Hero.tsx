@@ -17,7 +17,7 @@ export default function Hero() {
     setPinnedId((current) => (current === id ? null : id));
 
   return (
-    <div className="grid items-start gap-12 md:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] md:gap-16">
+    <div className="grid items-start gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] md:gap-16">
       <Bio
         pinnedId={pinnedId}
         onHover={setHoveredId}
