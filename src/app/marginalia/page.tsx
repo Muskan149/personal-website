@@ -45,12 +45,12 @@ export default function MarginaliaPage() {
             </CaptionTile>
             <div className="flex min-w-0 flex-col items-start gap-2">
               <a
-                href={myReligion.src}
+                href="https://lnkd.in/p/eampgwqa"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-base text-brown underline decoration-brown underline-offset-4"
               >
-                <strong>[READ]</strong> On Karma
+                <strong>[READ]</strong> On Surrendering
               </a>
               <CaptionTile
                 caption="Montserrat, Spain – the hike that got me on my four limbs"
@@ -68,9 +68,6 @@ export default function MarginaliaPage() {
             <div className="col-start-1 row-start-2 flex min-w-0 flex-col items-start gap-2 self-start">
               <CaptionTile
                 caption="36 hours in Turkey"
-                href="https://lnkd.in/p/eampgwqa"
-                external
-                ariaLabel="On Surrendering"
                 className="block w-full"
               >
                 <Image
@@ -81,12 +78,12 @@ export default function MarginaliaPage() {
                 />
               </CaptionTile>
               <a
-                href="https://lnkd.in/p/eampgwqa"
+                href={myReligion.src}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-base text-brown underline decoration-brown underline-offset-4"
               >
-                <strong>[READ]</strong> On Surrendering
+                <strong>[READ]</strong> On Karma
               </a>
             </div>
             <div className="col-start-2 row-start-2 flex min-w-0 flex-col items-start gap-2">
