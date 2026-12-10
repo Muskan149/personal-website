@@ -23,7 +23,8 @@ export default function Hero() {
         onHover={setHoveredId}
         onTogglePin={togglePin}
       />
-      <div>
+      {/* On mobile the camera sits above the bio; on desktop it's the right column. */}
+      <div className="order-first md:order-none">
         <Camera activeId={activeId} />
       </div>
     </div>
