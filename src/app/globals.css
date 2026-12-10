@@ -5,8 +5,12 @@
   --color-brown: #8b5e3c;
   --color-brown-deep: #6f4a2f;
   --color-brick: #9c3a2c;
+  --color-marigold: #ffe600;
   --font-sans: var(--font-inter);
+  --font-literata: var(--font-literata-file);
+  --font-serif: var(--font-lora);
   --font-samarkan: var(--font-samarkan-file);
+  --font-hand: var(--font-caveat);
   --animate-tilt: tilt 1000ms ease-in-out;
   --animate-shake: shake 1000ms ease-in-out;
 }
@@ -91,8 +95,9 @@
   }
 }
 
+/* Lora is the default font; font-* classes override it. */
 body {
   background: var(--color-cream);
   color: var(--color-brown);
-  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  font-family: var(--font-lora), Georgia, serif;
 }

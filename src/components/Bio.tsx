@@ -12,7 +12,7 @@ export default function Bio({
   onTogglePin,
 }: BioProps) {
   return (
-    <div className="space-y-6 text-base leading-7 text-brown-deep">
+    <div className="space-y-6 font-serif text-base leading-7 text-brown-deep">
       {bio.map((segments, i) => (
         <p key={i}>
           {segments.map((segment) => {
@@ -49,7 +49,9 @@ export default function Bio({
                     onTogglePin(id);
                   }
                 }}
-                style={{ backgroundColor: highlights[id].color }}
+                style={{
+                  backgroundColor: highlights[id].color,
+                }}
                 className="box-decoration-clone cursor-pointer rounded px-1 transition-shadow outline-none focus-visible:ring-2 focus-visible:ring-brown/40"
               >
                 {segment.text}
