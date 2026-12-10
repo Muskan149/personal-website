@@ -8,6 +8,7 @@ import diwali from "@/assets/marginalia/diwali.jpeg";
 import nyc from "@/assets/marginalia/nyc.jpg";
 import nyc2 from "@/assets/marginalia/nyc2.png";
 import montserrat from "@/assets/marginalia/montserrat.jpeg";
+import myReligion from "@/assets/marginalia/my_religion.jpeg";
 import turkey from "@/assets/marginalia/turkey.jpeg";
 import sf from "@/assets/marginalia/sf.jpeg";
 import ultimateFrisbee from "@/assets/marginalia/ultimate_frisbee.jpeg";
@@ -45,12 +46,12 @@ export default function MarginaliaPage() {
           </div>
           <div className="flex min-w-0 flex-col items-start gap-2">
             <a
-              href="https://lnkd.in/p/eampgwqa"
+              href={myReligion.src}
               target="_blank"
               rel="noopener noreferrer"
               className="text-base text-brown underline decoration-brown underline-offset-4"
             >
-              <strong>[READ]</strong> On Surrendering
+              <strong>[READ]</strong> On Karma
             </a>
             <div className="group relative w-full flex-1">
               <Image
@@ -89,30 +90,45 @@ export default function MarginaliaPage() {
                 </span>
               </div>
             </a>
-            {/* TODO: replace href with the On Karma post URL */}
             <a
-              href="#"
+              href="https://lnkd.in/p/eampgwqa"
               target="_blank"
               rel="noopener noreferrer"
               className="text-base text-brown underline decoration-brown underline-offset-4"
             >
-              <strong>[READ]</strong> On Karma
+              <strong>[READ]</strong> On Surrendering
             </a>
           </div>
-          <div className="group relative col-start-2 row-start-2 min-w-0">
-            <Image
-              src={bazaar}
-              alt="Entrance to the Grand Bazaar in Istanbul"
-              fill
-              sizes="(min-width: 768px) 320px, 50vw"
-              className="object-cover"
-            />
-            <div className="pointer-events-none absolute inset-0 bg-brick/60 opacity-0 transition-opacity duration-200 group-hover:opacity-100" />
-            <div className="pointer-events-none absolute inset-0 flex items-center justify-center px-3 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
-              <span className="text-center text-base text-marigold drop-shadow-md">
-                Discovered my love for citrus tea at the Grand Bazaar
-              </span>
-            </div>
+          <div className="col-start-2 row-start-2 flex min-w-0 flex-col items-start gap-2">
+            <a
+              href="https://www.cc.gatech.edu/news/hack-wcc-gives-students-24-hours-turn-ideas-impact"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-base text-brown underline decoration-brown underline-offset-4"
+            >
+              <strong>[NEWS]</strong> Hack Like W@CC 2026 featured by GT
+            </a>
+            <a
+              href="https://www.cc.gatech.edu/news/hack-wcc-gives-students-24-hours-turn-ideas-impact"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Hack Like W@CC 2026 featured by GT"
+              className="group relative block w-full flex-1"
+            >
+              <Image
+                src={waCC2}
+                alt="Three friends smiling in front of Tech Tower at Georgia Tech"
+                fill
+                sizes="(min-width: 768px) 320px, 50vw"
+                className="object-cover"
+              />
+              <div className="pointer-events-none absolute inset-0 bg-brick/60 opacity-0 transition-opacity duration-200 group-hover:opacity-100" />
+              <div className="pointer-events-none absolute inset-0 flex items-center justify-center px-3 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+                <span className="text-center text-base text-marigold drop-shadow-md">
+                  3/5 of W@CC 2026
+                </span>
+              </div>
+            </a>
           </div>
           <div className="group relative col-span-2 row-start-3 aspect-5/3 min-w-0">
             <Image
@@ -131,40 +147,28 @@ export default function MarginaliaPage() {
               </span>
             </div>
           </div>
-          <div className="col-start-1 row-start-4 flex min-w-0 flex-col items-start gap-2">
-            <a
-              href="https://www.cc.gatech.edu/news/hack-wcc-gives-students-24-hours-turn-ideas-impact"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-base text-brown underline decoration-brown underline-offset-4"
-            >
-              <strong>[NEWS!]</strong> Hack Like W@CC 2026 featured by GT
-            </a>
-            <a
-              href="https://www.cc.gatech.edu/news/hack-wcc-gives-students-24-hours-turn-ideas-impact"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Hack Like W@CC 2026 featured by GT"
-              className="group relative block aspect-4/5 w-full"
-            >
-              <Image
-                src={waCC2}
-                alt="Three friends smiling in front of Tech Tower at Georgia Tech"
-                fill
-                sizes="(min-width: 768px) 320px, 50vw"
-                className="object-cover"
-              />
-              <div className="pointer-events-none absolute inset-0 bg-brick/60 opacity-0 transition-opacity duration-200 group-hover:opacity-100" />
-              <div className="pointer-events-none absolute inset-0 flex items-center justify-center px-3 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
-                <span className="text-center text-base text-marigold drop-shadow-md">
-                  3/5 of W@CC 2026
-                </span>
-              </div>
-            </a>
+          <div className="group relative col-start-1 row-start-4 aspect-4/5 min-w-0">
+            <Image
+              src={bazaar}
+              alt="Entrance to the Grand Bazaar in Istanbul"
+              fill
+              sizes="(min-width: 768px) 320px, 50vw"
+              className="object-cover"
+            />
+            <div className="pointer-events-none absolute inset-0 bg-brick/60 opacity-0 transition-opacity duration-200 group-hover:opacity-100" />
+            <div className="pointer-events-none absolute inset-0 flex items-center justify-center px-3 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span className="text-center text-base text-marigold drop-shadow-md">
+                Discovered my love for citrus tea at the Grand Bazaar
+              </span>
+            </div>
           </div>
         </div>
         <div className="flex w-full shrink-0 flex-col gap-4 md:w-96">
-          <div className="group relative w-full">
+          <Link
+            href="/marginalia/potlucks"
+            aria-label="you need to organize at least three potlucks"
+            className="group relative block w-full"
+          >
             <Image
               src={diwali}
               alt="Diwali"
@@ -177,16 +181,13 @@ export default function MarginaliaPage() {
                 Diwali 2026
               </span>
             </div>
-          </div>
-          {/* TODO: replace href with the potlucks post URL */}
-          <a
-            href="#"
-            target="_blank"
-            rel="noopener noreferrer"
+          </Link>
+          <Link
+            href="/marginalia/potlucks"
             className="self-start text-base text-brown underline decoration-brown underline-offset-4"
           >
             <strong>[READ]</strong> you need to organize at least three potlucks
-          </a>
+          </Link>
           <div className="grid w-full grid-cols-2 gap-4">
             <div className="group relative aspect-3/4 min-w-0">
               <Image
