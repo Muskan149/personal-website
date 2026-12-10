@@ -85,7 +85,7 @@ export default function NavLinks() {
           <nav
             id="mobile-nav"
             aria-label="Main"
-            className="fixed inset-0 z-50 flex flex-col items-center justify-center gap-10 bg-cream font-literata text-3xl text-brown"
+            className="fixed inset-0 z-50 flex flex-col items-center justify-center gap-8 bg-cream font-literata text-xl text-brown"
           >
             <Links onNavigate={() => setOpen(false)} />
           </nav>
