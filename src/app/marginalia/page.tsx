@@ -27,7 +27,7 @@ export default function MarginaliaPage() {
         </h1>
         <NavLinks />
       </div>
-      <div className="flex flex-col-reverse gap-8 md:flex-row md:items-start md:justify-between">
+      <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
         <div className="grid min-w-0 max-w-164 flex-1 grid-cols-2 grid-rows-[1fr_1fr_auto_auto] gap-4">
           <div className="group relative block min-w-0">
             <Image
