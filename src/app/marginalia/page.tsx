@@ -125,8 +125,8 @@ export default function MarginaliaPage() {
             <div className="pointer-events-none absolute inset-0 bg-brick/60 opacity-0 transition-opacity duration-200 group-hover:opacity-100" />
             <div className="pointer-events-none absolute inset-0 flex items-center justify-center px-3 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
               <span className="text-center text-base text-marigold drop-shadow-md">
-                Ultimate Frisbee at Barcelona, circa 2024. One of my happiest
-                memories in Spain – throwing discs and running around with my
+                Ultimate Frisbee at Barcelona, circa 2024 – One of my happiest
+                memories in Spain! Throwing discs and running around with my
                 classmates gave me a new appreciation for group sports
               </span>
             </div>
