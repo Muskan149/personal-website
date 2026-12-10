@@ -12,11 +12,11 @@ const stalls = [
   {
     src: "/assets/farmers-market-stalls/stall-1.png",
     alt: "A cafe stall with pastries, coffee and a chalkboard menu",
-    caption: "If I could have the same breakfast every day (without health or financial implications) it’d be iced almond latte and chocolate croissant, toasted",
+    caption: "If I could have the same breakfast every day (without health or financial implications) it’d be chocolate croissant and cold brew",
     width: 468,
   },
   {
-    src: "/assets/farmers-market-stalls/stall-6-market.png",
+    src: "/assets/farmers-market-stalls/stall-2-fitness.png",
     alt: "A fitness stall with dumbbells, an exercise ball, resistance bands and a weekly workout chalkboard",
     caption: (
       <>
@@ -32,19 +32,19 @@ const stalls = [
   {
     src: "/assets/farmers-market-stalls/stall-3.png",
     alt: "A sweets stall with marigold garlands and bangles",
-    caption: "Delhi: my home and land of chaai, chaat and chudiyaaan 🛺",
+    caption: "Delhi: my home and land of chai, chaat and chudiyaan 🛺",
     width: 431,
   },
   {
     src: "/assets/farmers-market-stalls/stall-4.png",
     alt: "A tech desk with a laptop and storage boxes",
-    caption: "I got the hardware bug last semester after working on the software side for my whole life (i.e. 5 years). I'm currently learning PCB design and how to organize circuits in a compact form so people can wear them",
+    caption: "I caught the hardware bug last semester after working on the software side for my whole life (i.e. 5 years). I'm currently learning PCB design and how to organize circuits in a compact form so people can wear them",
     width: 393,
   },
   {
     src: "/assets/farmers-market-stalls/stall-5.png",
     alt: "A travel shop with postcards, a globe and a suitcase",
-    caption: "Travel (!) fills my life with color. The way to my heart is a walkable city. Let's run back: New York City, London, and Barcelona.",
+    caption: "Travel (!) fills my life with color. The way to my heart is a walkable city. Let's run back: Sitges, Istanbul, and New York.",
     width: 485,
   },
 ];
@@ -65,7 +65,7 @@ export default function MarketBanner() {
   ];
 
   return (
-    <section aria-label="Farmers market" className="mt-6 md:mt-9">
+    <section aria-label="Farmers market" className="mt-15">
       <div className="flex w-full items-end">
         {stalls.map((stall, index) => (
           <div
@@ -88,13 +88,13 @@ export default function MarketBanner() {
       </div>
       <div
         aria-live="polite"
-        className="mt-0 grid text-center text-sm text-brown/60"
+        className="-mt-1 md:-mt-5 grid items-start justify-items-center text-center text-sm text-brown"
       >
         {captions.map((caption) => (
           <p
             key={caption.key}
             aria-hidden={!caption.active}
-            className={`col-start-1 row-start-1 transition-opacity duration-100 motion-reduce:transition-none ${
+            className={`col-start-1 row-start-1 px-4 py-2 transition-opacity duration-100 motion-reduce:transition-none ${
               caption.active ? "opacity-100" : "opacity-0"
             }`}
           >
